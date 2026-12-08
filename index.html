@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Boba Slide — Pearl Color Jam Puzzle</title>
+  <meta name="description" content="Slide trays, slurp glossy boba pearls, shatter Caramel Shelves, and build your cozy sunlit boba café on iOS.">
+  <style>
+    :root {
+      --cream: #FDF6EC;
+      --oak: #E6CCB2;
+      --ink: #3E2723;
+      --muted: #6D4C41;
+      --coral: #FF5A5F;
+      --amber: #D97706;
+      --card: rgba(255, 255, 255, 0.88);
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Rounded", "Helvetica Neue", sans-serif;
+      background: linear-gradient(180deg, var(--cream) 0%, var(--oak) 100%);
+      color: var(--ink);
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 48px 20px 64px; }
+    .hero {
+      background: var(--card);
+      border-radius: 28px;
+      padding: 40px 28px;
+      text-align: center;
+      box-shadow: 0 18px 48px rgba(62, 39, 35, 0.1);
+      border: 1px solid rgba(255, 255, 255, 0.8);
+    }
+    .icon {
+      width: 120px; height: 120px;
+      border-radius: 27px;
+      box-shadow: 0 12px 28px rgba(62, 39, 35, 0.18);
+      margin-bottom: 20px;
+    }
+    h1 { font-size: 2.2rem; font-weight: 800; letter-spacing: -0.02em; }
+    .sub { color: var(--amber); font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; font-size: 0.85rem; margin: 6px 0 18px; }
+    .lead { color: var(--muted); max-width: 540px; margin: 0 auto 28px; font-size: 1.05rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin-top: 28px; text-align: left; }
+    .pill {
+      background: rgba(253, 246, 236, 0.85);
+      border-radius: 18px;
+      padding: 18px;
+      border: 1px solid rgba(92, 64, 51, 0.1);
+    }
+    .pill h3 { font-size: 1rem; margin-bottom: 4px; }
+    .pill p { font-size: 0.9rem; color: var(--muted); }
+    nav { margin-top: 32px; display: flex; justify-content: center; gap: 18px; flex-wrap: wrap; }
+    nav a {
+      color: var(--ink); font-weight: 700; text-decoration: none;
+      background: var(--card); padding: 10px 18px; border-radius: 999px;
+      border: 1px solid rgba(92, 64, 51, 0.14);
+    }
+    nav a:hover { border-color: var(--coral); color: var(--coral); }
+    footer { text-align: center; margin-top: 36px; color: var(--muted); font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="hero">
+      <img class="icon" src="icon.png" alt="Boba Slide App Icon">
+      <h1>Boba Slide</h1>
+      <div class="sub">Pearl Color Jam Puzzle · iOS</div>
+      <p class="lead">
+        Slide unblocked cup trays on your sunlit wooden café counter, slurp matching glossy boba pearls from the glass dispenser, shatter Caramel Shelves, and unlock Signature Drinks.
+      </p>
+      <div class="grid">
+        <div class="pill">
+          <h3>🧋 30 Crafted Orders</h3>
+          <p>Master 10 jar layouts, Mystery (?) Trays, Caramel Seals, 1×1 mini cups, and Dam-Break avalanches.</p>
+        </div>
+        <div class="pill">
+          <h3>📅 Daily Barista Special</h3>
+          <p>Play a fresh daily puzzle every day, build your Daily Streak, and share your Order Card.</p>
+        </div>
+        <div class="pill">
+          <h3>✨ Cozy Café Makeover</h3>
+          <p>Earn Café Stars to unlock Cat-Ear &amp; Royal Crown cup lids, Sakura trails, and a Neon Boba Sign.</p>
+        </div>
+      </div>
+    </main>
+    <nav>
+      <a href="support.html">Support &amp; FAQ</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="mailto:apps@skymesh.app">Contact Skymesh</a>
+    </nav>
+    <footer>© 2026 Skymesh LLC. All rights reserved.</footer>
+  </div>
+</body>
+</html>
