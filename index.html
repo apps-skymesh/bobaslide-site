@@ -58,6 +58,11 @@
       border: 1px solid rgba(92, 64, 51, 0.14);
     }
     nav a:hover { border-color: var(--coral); color: var(--coral); }
+    .actions { margin-top: 0; gap: 10px; }
+    .actions a { display: inline-flex; align-items: center; min-height: 44px; }
+    .actions .download { background: var(--ink); border-color: var(--ink); color: white; }
+    .actions .download:hover { background: var(--muted); border-color: var(--muted); }
+    a:focus-visible { outline: 2px solid var(--muted); outline-offset: 4px; }
     footer { text-align: center; margin-top: 36px; color: var(--muted); font-size: 0.85rem; }
   </style>
 </head>
@@ -70,8 +75,9 @@
       <p class="lead">
         Slide unblocked cup trays on your sunlit wooden café counter, slurp matching glossy boba pearls from the glass dispenser, shatter Caramel Shelves, and unlock Signature Drinks.
       </p>
-      <nav aria-label="Daily puzzle" id="daily-puzzle" hidden>
-        <a id="daily-link">Open Daily Special</a>
+      <nav aria-label="Play Boba Slide" class="actions">
+        <a id="daily-link" hidden>Open Daily Order</a>
+        <a class="download" href="https://apps.apple.com/app/id6844296763">Download on the App Store</a>
       </nav>
       <div class="grid">
         <div class="pill">
@@ -97,9 +103,13 @@
   </div>
   <script>
     const daily = new URLSearchParams(location.search).get('daily');
-    if (daily && /^\d{4}-\d{2}-\d{2}$/.test(daily)) {
-      document.getElementById('daily-link').href = 'bobaslide://daily/' + daily;
-      document.getElementById('daily-puzzle').hidden = false;
+    if (daily && /^20(?:2[6-9]|[3-9]\d)-\d{2}-\d{2}$/.test(daily)) {
+      const date = new Date(daily + 'T00:00:00Z');
+      if (!Number.isNaN(date.getTime()) && date.toISOString().slice(0, 10) === daily) {
+        const dailyLink = document.getElementById('daily-link');
+        dailyLink.href = 'bobaslide://daily/' + daily;
+        dailyLink.hidden = false;
+      }
     }
   </script>
 </body>
